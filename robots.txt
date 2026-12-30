@@ -1,0 +1,33 @@
+User-agent: *
+Allow: /
+
+User-agent: GPTBot
+Allow: /
+
+User-agent: OAI-SearchBot
+Allow: /
+
+User-agent: ChatGPT-User
+Allow: /
+
+User-agent: ClaudeBot
+Allow: /
+
+User-agent: PerplexityBot
+Allow: /
+
+User-agent: Google-Extended
+Allow: /
+
+User-agent: Yeti
+Allow: /
+
+User-agent: Googlebot
+Allow: /
+
+User-agent: Bingbot
+Allow: /
+
+Sitemap: https://seodaemunprinterrental.hp7.co.kr/sitemap.xml
+
+#DaumWebMasterTool:2817ce05281beeecce54a70107944f0a362dd9d1db680d9874129af444a9b2a7:rLrYyw4MxGhimmzPahYVGQ==
